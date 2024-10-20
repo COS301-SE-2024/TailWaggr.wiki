@@ -43,7 +43,7 @@ You can view our SRS [Here](docs/srs.pdf)
   <!-- Timothy Whitaker -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Timothy_Whitaker.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Timothy_Whitaker.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Timothy Whitaker</b></h2>
@@ -58,7 +58,7 @@ You can view our SRS [Here](docs/srs.pdf)
   <!-- Scott Bebington -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Scott_Bebington.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Scott_Bebington.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Scott Bebington</b></h2>
@@ -73,7 +73,7 @@ You can view our SRS [Here](docs/srs.pdf)
   <!-- Ethan Groenendyk -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Ethan_Groenendyk.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Ethan_Groenendyk.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Ethan Groenendyk</b></h2>
@@ -88,7 +88,7 @@ You can view our SRS [Here](docs/srs.pdf)
   <!-- Given Chauke -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Given_Chauke.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Given_Chauke.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Given Chauke</b></h2>
@@ -103,7 +103,7 @@ You can view our SRS [Here](docs/srs.pdf)
   <!-- Nicholas Harvey -->
   <tr>
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Nicholas_Harvey.png" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Nicholas_Harvey.png" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Nicholas Harvey</b></h2>
