@@ -39,13 +39,83 @@ You can view our SRS [Here](docs/srs.pdf)
 
 ## The Team
 
-| Name             | Role            | Description                                                                                                | Photo                                       | LinkedIn                                                                                         |
-|------------------|-----------------|------------------------------------------------------------------------------------------------------------|---------------------------------------------|--------------------------------------------------------------------------------------------------|
-| Timothy Whitaker| Project Manager, Integration Engineer | I am a student and employee who loves computers and programming. Many fields of computer science interest me especially game development and some of my other interests include gyming, socializing, reading and playing guitar.                                                                            | ![Timothy Whitaker](https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Timothy_Whitaker.jpg) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/timothy-whitaker-34ab281bb/) |
-| Scott Bebington  |        UI Engineer         | I am a final year computer science student specializing in front end development. My other hobbies include working out and socializing.                                                                             | ![Scott Bebington](https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Scott_Bebington.jpg)   | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/scott-bebington/) |
-| Ethan Groenendyk      |       Business Analyst          | I am a passionate game dev looking to gameify and make good fun out of my projects                                                                               | ![Ethan Groenendyk](https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Ethan_Groenendyk.jpg)           | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/ethan-groenendyk-183620142/) |
-| Given Chauke  |        Service Engineer         | Life long learner who enjoys challenges and building useful software products. Interested in gaming 🎮 and board games ♟                                                                             | ![Given Chauke](https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Given_Chauke.jpg)     | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/given-chauke-10a6b927a/) |
-| Nicholas Harvey    |        Dev Ops Engineer         | I have a lot of interest in the future of technology and how it might impact the world, especially the use of AI in a supportive capacity to assist people in their endeavours to enhance productivity more than using either AI or people could accomplish alone. This interest has led to me developing a passion for programming, especially the more mathematically and data-oriented side of things - and thus, I tend to work best in a backend capacity.                                                                           | ![Nicholas Harvey](https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Nicholas_Harvey.png)       | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/nicholas-harvey-b11455144/) |
+<table style="border: 1px solid #ccc; width: 100%; font-family: Arial, sans-serif; border-collapse: collapse;">
+  <!-- Timothy Whitaker -->
+  <tr style="border-bottom: 1px solid #ccc;">
+    <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
+      <img src="assets/team/Timothy_Whitaker.jpg" width="175" height="auto" >
+    </td>
+    <td style="vertical-align: top; width: 70%; padding: 20px;">
+      <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Timothy Whitaker</b></h2>
+      <b style="font-size: 18px; color: #CCC;">Project Manager, Integration Engineer</b>
+      <p style="font-size: 16px; color: #CCC; line-height: 1.5;">
+        A dedicated student and professional with a passion for computers and programming. Timothy is particularly interested in game development and enjoys a variety of activities including gym workouts, socializing, reading, and playing the guitar.
+      </p>
+      <a href="https://www.linkedin.com/in/timothy-whitaker-34ab281bb/"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      <a href="https://github.com/Timothy-333"><img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    </td>
+  </tr>
+  <!-- Scott Bebington -->
+  <tr style="border-bottom: 1px solid #ccc;">
+    <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
+      <img src="assets/team/Scott_Bebington.jpg" width="175" height="auto" >
+    </td>
+    <td style="vertical-align: top; width: 70%; padding: 20px;">
+      <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Scott Bebington</b></h2>
+      <b style="font-size: 18px; color: #CCC;">UI Engineer</b>
+      <p style="font-size: 16px; color: #CCC; line-height: 1.5;">
+        A final-year computer science student specializing in front-end development. Scott's hobbies include working out and socializing, reflecting his dynamic and engaging personality.
+      </p>
+      <a href="https://www.linkedin.com/in/scott-bebington/"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      <a href="https://github.com/Scott-Bebington"><img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    </td>
+  </tr>
+  <!-- Ethan Groenendyk -->
+  <tr style="border-bottom: 1px solid #ccc;">
+    <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
+      <img src="assets/team/Ethan_Groenendyk.jpg" width="175" height="auto" >
+    </td>
+    <td style="vertical-align: top; width: 70%; padding: 20px;">
+      <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Ethan Groenendyk</b></h2>
+      <b style="font-size: 18px; color: #CCC;">Business Analyst, Game Developer</b>
+      <p style="font-size: 16px; color: #CCC; line-height: 1.5;">
+        A passionate game developer who loves to gamify projects and create enjoyable experiences. Ethan's enthusiasm for game development drives his innovative approach to business analysis.
+      </p>
+      <a href="https://www.linkedin.com/in/ethan-groenendyk-183620142/"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      <a href="https://github.com/EthanGroenendyk"><img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    </td>
+  </tr>
+  <!-- Given Chauke -->
+  <tr style="border-bottom: 1px solid #ccc;">
+    <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
+      <img src="assets/team/Given_Chauke.jpg" width="175" height="auto" >
+    </td>
+    <td style="vertical-align: top; width: 70%; padding: 20px;">
+      <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Given Chauke</b></h2>
+      <b style="font-size: 18px; color: #CCC;">Service Engineer</b>
+      <p style="font-size: 16px; color: #CCC; line-height: 1.5;">
+        A lifelong learner who thrives on challenges and enjoys building useful software products. Given is also an avid gamer and board game enthusiast, always eager to explore new strategies and technologies.
+      </p>
+      <a href="https://www.linkedin.com/in/given-chauke-10a6b927a/"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      <a href="https://github.com/GivenChauke"><img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    </td>
+  </tr>
+  <!-- Nicholas Harvey -->
+  <tr>
+    <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
+      <img src="assets/team/Nicholas_Harvey.png" width="175" height="auto" >
+    </td>
+    <td style="vertical-align: top; width: 70%; padding: 20px;">
+      <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Nicholas Harvey</b></h2>
+      <b style="font-size: 18px; color: #CCC;">DevOps Engineer</b>
+      <p style="font-size: 16px; color: #CCC; line-height: 1.5;">
+        Deeply interested in the future of technology and its potential impact on the world, especially the role of AI in enhancing productivity. Nicholas excels in backend development, driven by his passion for programming and data-oriented tasks.
+      </p>
+      <a href="https://www.linkedin.com/in/nicholas-harvey-b11455144/"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      <a href="https://github.com/u22522116"><img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    </td>
+  </tr>
+</table>
 
 ## Core Features
 
