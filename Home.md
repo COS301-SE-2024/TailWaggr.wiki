@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/images/image-removebg-preview.png" alt="Argonauts Logo" width="400"><img src="assets/images/Argonautsogo.png" alt="Argonauts Logo" width="250">
+<img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/images/image-removebg-preview.png" alt="Argonauts Logo" width="400"><img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/images/Argonautsogo.png" alt="Argonauts Logo" width="250">
 
 ---
 
@@ -72,7 +72,7 @@ You can use the app in chrome, for mobile you can download a version of the app 
   <!-- Timothy Whitaker -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Timothy_Whitaker.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Timothy_Whitaker.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Timothy Whitaker</b></h2>
@@ -87,7 +87,7 @@ You can use the app in chrome, for mobile you can download a version of the app 
   <!-- Scott Bebington -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Scott_Bebington.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Scott_Bebington.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Scott Bebington</b></h2>
@@ -102,7 +102,7 @@ You can use the app in chrome, for mobile you can download a version of the app 
   <!-- Ethan Groenendyk -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Ethan_Groenendyk.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Ethan_Groenendyk.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Ethan Groenendyk</b></h2>
@@ -117,7 +117,7 @@ You can use the app in chrome, for mobile you can download a version of the app 
   <!-- Given Chauke -->
   <tr style="border-bottom: 1px solid #ccc;">
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Given_Chauke.jpg" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Given_Chauke.jpg" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Given Chauke</b></h2>
@@ -132,7 +132,7 @@ You can use the app in chrome, for mobile you can download a version of the app 
   <!-- Nicholas Harvey -->
   <tr>
     <td style="vertical-align: top; width: 30%; padding: 20px; text-align: center;">
-      <img src="assets/team/Nicholas_Harvey.png" width="175" height="auto" >
+      <img src="https://github.com/COS301-SE-2024/TailWaggr/blob/main/assets/team/Nicholas_Harvey.png" width="175" height="auto" >
     </td>
     <td style="vertical-align: top; width: 70%; padding: 20px;">
       <h2 style="font-size: 24px; margin: 0 0 10px; color: #EEE;"><b>Nicholas Harvey</b></h2>
